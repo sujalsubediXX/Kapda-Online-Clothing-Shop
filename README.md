@@ -2,8 +2,8 @@
 
 A mobile clothing store app.
 
-- `mobile/`: Expo React Native app (TypeScript, React Navigation, TanStack Query, Zustand, secure token storage)
-- `server/`: Node.js, Express 5, TypeScript, MongoDB (Mongoose), JWT auth with rotating refresh tokens
+- `mobile/`: Expo React Native app 
+- `server/`: Node.js, Express 5, MongoDB (Mongoose), JWT auth with rotating refresh tokens
 
 ## Features
 
@@ -12,15 +12,14 @@ A mobile clothing store app.
 - Product page with image gallery, colour and size picker, live stock, reviews and related items
 - Wishlist, shopping bag, promo codes and free-delivery progress
 - Checkout with saved addresses, Cash on Delivery or Khalti
-- Order list, status timeline, cancellation and payment retry
+- Order list, status timeline
 - Register, sign in, profile and address management
 - Dark mode, pull-to-refresh, loading, empty and error states
 
 **API**
 - 15-minute access tokens and rotating 30-day refresh tokens
-- Zod validation, Helmet, CORS allow-list, rate limiting and compression
+- Helmet, CORS allow-list, rate limiting and compression
 - Server-side pricing, stock reservation and restock on cancel
-- Khalti ePayment with server-side verification
 - Admin API for products, orders, coupons and stats
 - Seed script with 16 products and 2 coupons
 
